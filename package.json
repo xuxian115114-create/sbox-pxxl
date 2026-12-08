@@ -1,0 +1,1 @@
+{"name":"sbox-pxxl","version":"1.0.0","description":"VLESS WS node with subscription endpoint","private":true,"main":"server.js","scripts":{"start":"node server.js"}}
